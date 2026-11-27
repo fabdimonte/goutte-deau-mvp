@@ -1,0 +1,22 @@
+# Données téléchargées et base générée : se recréent avec « python -m goutte_deau initialiser »
+data/brut/
+data/*.db
+data/*.db-journal
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Divers
+.DS_Store
+Thumbs.db
+
+# Modèle entraîné (se recrée avec « python -m goutte_deau entrainer »)
+modeles/*.joblib

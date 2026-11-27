@@ -1,0 +1,6 @@
+-r requirements.txt
+# Outils de développement : tests, couverture, qualité du code, figures
+pytest>=8
+pytest-cov>=5
+ruff>=0.4
+matplotlib>=3.8
