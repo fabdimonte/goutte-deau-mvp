@@ -1,0 +1,90 @@
+{
+  "date": "2026-11-27",
+  "mesures": {
+    "observations": 118892,
+    "jours_stations": 15076,
+    "completude_precipitations_pct": 99.25,
+    "jours_exploitables_pct": 96.28,
+    "fraicheur_jours": 1,
+    "derniere_observation": "2026-11-26",
+    "modele": "Gradient boosting",
+    "annee_test": 2025,
+    "auc_test": 0.808,
+    "gain_brier_test_pct": 23.7,
+    "calibration_ece_test": 0.015,
+    "gain_brier_suivi_pct": 25.6,
+    "duree_entrainement_s": 2.7,
+    "taille_modele_ko": 53.5,
+    "requetes": 100,
+    "latence_api_mediane_ms": 4.0,
+    "latence_api_p95_ms": 19.0,
+    "erreurs_serveur": 0,
+    "energie_entrainement_wh": 0.034,
+    "co2e_entrainement_mg": 1.69,
+    "taille_base_mo": 19.7,
+    "telechargements_mo": 73.7,
+    "variables_utilisees": 17
+  },
+  "objectifs": {
+    "completude_precipitations_pct": {
+      "description": "Relevés dont les précipitations sont renseignées (%)",
+      "valeur": 99.25,
+      "objectif": ">= 95.0",
+      "atteint": true
+    },
+    "jours_exploitables_pct": {
+      "description": "Jours-stations avec une pluie calculable (%)",
+      "valeur": 96.28,
+      "objectif": ">= 90.0",
+      "atteint": true
+    },
+    "fraicheur_jours": {
+      "description": "Jours entre aujourd'hui et la dernière observation",
+      "valeur": 1,
+      "objectif": "<= 3",
+      "atteint": true
+    },
+    "auc_test": {
+      "description": "AUC sur l'année de test (0,5 = hasard)",
+      "valeur": 0.808,
+      "objectif": ">= 0.75",
+      "atteint": true
+    },
+    "gain_brier_test_pct": {
+      "description": "Gain de l'erreur de Brier sur la climatologie (%)",
+      "valeur": 23.7,
+      "objectif": ">= 10.0",
+      "atteint": true
+    },
+    "calibration_ece_test": {
+      "description": "Écart moyen entre probabilité annoncée et fréquence observée",
+      "valeur": 0.015,
+      "objectif": "<= 0.05",
+      "atteint": true
+    },
+    "gain_brier_suivi_pct": {
+      "description": "Même gain sur les données plus récentes que l'apprentissage (%)",
+      "valeur": 25.6,
+      "objectif": ">= 10.0",
+      "atteint": true
+    },
+    "latence_api_p95_ms": {
+      "description": "Temps de réponse de l'API, 95e centile (ms)",
+      "valeur": 19.0,
+      "objectif": "<= 200.0",
+      "atteint": true
+    },
+    "duree_entrainement_s": {
+      "description": "Durée totale de sélection et d'entraînement (s)",
+      "valeur": 2.7,
+      "objectif": "<= 60.0",
+      "atteint": true
+    },
+    "taille_modele_ko": {
+      "description": "Poids du modèle sauvegardé (Ko)",
+      "valeur": 53.5,
+      "objectif": "<= 1024.0",
+      "atteint": true
+    }
+  }
+}

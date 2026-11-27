@@ -1,0 +1,24 @@
+id;tache;phase;semaine_debut;semaine_fin;jours_personnes;cout_personnel_eur
+T01;Lancement, charte de projet, choix de la méthode;Cadrage;1;1;6;3370
+T02;Outils collaboratifs : dépôt, tableau, intégration continue;Cadrage;1;2;6;3320
+T03;Architecture : diagrammes d'architecture et de composants;Architecture;2;3;6;3180
+T04;Identification et analyse des données météo pertinentes;Données;2;3;7;3760
+T05;Collecte et nettoyage des observations;Données;3;4;8;4120
+T06;Base de données, tables quotidiennes et climatologie;Données;4;5;7;3600
+T07;Variables, repères de comparaison (climatologie, persistance);Modèle;5;6;6;3300
+T08;Entraînement, sélection et évaluation du modèle;Modèle;6;8;8;4400
+T09;Contrôle de la calibration et du suivi du modèle;Modèle;8;8;4;2250
+T10;API FastAPI : prévision, stations, historique;API;7;8;8;4040
+T11;Tests automatiques et intégration continue;API;7;9;7;3580
+T12;Interface Streamlit de démonstration;Interface;8;9;8;3880
+T13;Règles d'accessibilité et premier contrôle;Interface;9;10;5;2460
+T14;Documentation du dépôt et document explicatif;Recette;9;10;7;3900
+T15;Étude d'éco-responsabilité et d'hébergement;Recette;9;10;5;2620
+T16;Recette du MVP et revue avec France Météo;Recette;10;10;5;2730
+T17;Extension à toutes les régions, collecte planifiée;Industrialisation;11;14;16;8400
+T18;Intégration des capteurs IoT (flux temps réel);Industrialisation;12;19;35;18100
+T19;Modèle amélioré : prévisions de J+1 à J+7, réentraînement planifié;Industrialisation;13;18;25;13750
+T20;Interface complète et accessible (RGAA);Interface complète;15;22;43;21000
+T21;Sécurité, hébergement responsable, mise en production;Mise en service;20;24;19;10180
+T22;Pilote avec des agriculteurs et recueil des retours;Mise en service;23;25;11;6090
+T23;Bilan, formation des utilisateurs, mise en service;Mise en service;26;26;6;3330
