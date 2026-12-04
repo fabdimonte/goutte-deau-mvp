@@ -42,6 +42,3 @@ target-version = "py311"
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP"]
 
-[tool.ruff.lint.per-file-ignores]
-# Les scripts de figures et de planning contiennent des tableaux de données et des libellés longs.
-"scripts/*" = ["E501"]

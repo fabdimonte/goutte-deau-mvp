@@ -1,7 +1,7 @@
 """Indicateurs qualité du MVP : mesure automatique et comparaison à des objectifs chiffrés.
 
 Quatre familles : données, modèle, service (API) et sobriété numérique. Les indicateurs de
-code (tests, couverture, style) sont mesurés par pytest et ruff, voir docs/QUALITE.md.
+code (tests, couverture, style) sont mesurés par pytest et ruff.
 """
 
 from __future__ import annotations
