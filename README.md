@@ -78,8 +78,3 @@ remplace pas une prévision officielle.
 ## Données et licence
 
 Observations SYNOP de Météo-France (data.gouv.fr, Licence Ouverte 2.0).
-
-## Réalisation
-
-Projet fait pour la formation ISCOD (Bloc 2), avec l'aide d'un assistant IA (Claude). Le formateur
-a accepté cet usage.
