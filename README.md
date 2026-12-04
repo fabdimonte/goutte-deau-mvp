@@ -109,3 +109,7 @@ pas une prévision météo officielle. Détails dans [docs/QUALITE.md](docs/QUAL
 
 Observations SYNOP de Météo-France, jeu « Archive Synop OMM » publié sur data.gouv.fr sous
 Licence Ouverte 2.0. La source doit être citée, l'interface l'affiche en pied de page.
+
+## Réalisation
+
+Projet réalisé dans le cadre de la formation ISCOD (Bloc 2), avec l'aide d'un assistant IA (Claude), utilisation acceptée par le formateur. Le code, les choix et les résultats ont été relus et validés par l'auteur.
